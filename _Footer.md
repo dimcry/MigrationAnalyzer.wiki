@@ -4,7 +4,7 @@ It **Collects** and **Analyzes** mailbox migration logs, then highlights the **E
 
 1. For multiple users
 1. For different migration types:
-* Hybrid / Remote moves
-* IMAP
-* Cutover
-* Staged
+**  Hybrid / Remote moves
+**  IMAP
+**  Cutover
+**  Staged
