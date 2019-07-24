@@ -1,1 +1,1 @@
-Welcome to the **MigrationAnalyzer** wiki!
+# Welcome to the **MigrationAnalyzer** wiki!
