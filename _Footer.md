@@ -1,1 +1,1 @@
-Customer footer
+Custom footer
