@@ -1,6 +1,6 @@
 [Code](https://github.com/dimcry/MigrationAnalyzer) | [Releases](https://github.com/dimcry/MigrationAnalyzer/releases)
 
-------------------------------------------------------------------------------------------------------------------------------------------------------
+***
 
 # This is an **Automated Mailbox Migrations Troubleshooter**.
 
@@ -12,3 +12,4 @@
 *  IMAP
 *  Cutover
 *  Staged
+***
